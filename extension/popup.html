@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width:300px; background:#0C1020; color:#fff; font-family:system-ui; padding:1.2rem; }
+    .logo { color:#00DCFF; font-weight:800; font-size:1.2rem; margin-bottom:0.5rem; }
+    .status-row { display:flex; align-items:center; gap:0.5rem; font-size:0.8rem; color:#6B7A99; margin-bottom:1rem; }
+    .dot { width:8px; height:8px; border-radius:50%; background:#00E5A0; animation:pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+    .stat { background:#111827; border-radius:8px; padding:0.75rem; margin-bottom:0.5rem; display:flex; justify-content:space-between; align-items:center; }
+    .stat-label { font-size:0.75rem; color:#6B7A99; }
+    .stat-val { font-weight:700; color:#00DCFF; }
+    .btn { width:100%; padding:0.65rem; background:linear-gradient(135deg,#00DCFF22,#7B61FF22); border:1px solid #00DCFF44; color:#00DCFF; border-radius:8px; font-weight:700; cursor:pointer; margin-top:0.5rem; }
+  </style>
+</head>
+<body>
+  <div class="logo">🛡️ ThreatGate AI</div>
+  <div class="status-row"><div class="dot"></div> Engine Active</div>
+  <div class="stat">
+    <span class="stat-label">Transactions Scanned</span>
+    <span class="stat-val" id="scanned">0</span>
+  </div>
+  <div class="stat">
+    <span class="stat-label">Threats Blocked</span>
+    <span class="stat-val" style="color:#FF4560" id="blocked">0</span>
+  </div>
+  <div class="stat">
+    <span class="stat-label">Current Page Risk</span>
+    <span class="stat-val" style="color:#00E5A0" id="risk">Safe</span>
+  </div>
+  <button class="btn" onclick="window.open('http://localhost:5000/health')">Check Engine Status →</button>
+</body>
+</html>
